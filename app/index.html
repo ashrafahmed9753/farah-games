@@ -74,7 +74,7 @@ document.addEventListener('visibilitychange',function(){if(!document.hidden)chec
 setInterval(checkBuild,60000);
 var AR=function(n){return String(n).replace(/\d/g,function(x){return '٠١٢٣٤٥٦٧٨٩'[x]})};
 var el=null,hideT=0,done=false,timer=0;
-function show(t,ok){if(!el){el=document.createElement('div');el.setAttribute('dir','rtl');el.style.cssText='position:fixed;bottom:calc(env(safe-area-inset-bottom,0px) + 8px);left:50%;transform:translateX(-50%);z-index:2147483000;font:600 12px YallaCairo,"Noto Color Emoji",system-ui,sans-serif;padding:3px 12px;border-radius:12px;color:#fff;pointer-events:none;transition:opacity .4s;white-space:nowrap';(document.body||document.documentElement).appendChild(el)}
+function show(t,ok){if(!el){el=document.createElement('div');el.setAttribute('dir','rtl');el.style.cssText='position:fixed;bottom:0;left:0;right:0;height:40px;display:flex;align-items:center;justify-content:center;z-index:2147483000;font:600 12px YallaCairo,"Noto Color Emoji",system-ui,sans-serif;color:#fff;pointer-events:none;transition:opacity .4s;white-space:nowrap';(document.body||document.documentElement).appendChild(el);document.documentElement.classList.add('toast-bar')}
 el.style.background=ok?'rgba(22,128,60,.92)':'rgba(30,41,59,.88)';el.textContent=t;el.style.opacity=1}
 function hide(){if(el)el.style.opacity=0}
 function ask(w){return new Promise(function(res){var c=new MessageChannel(),to=setTimeout(function(){res(null)},3000);c.port1.onmessage=function(e){clearTimeout(to);res(e.data)};try{w.postMessage('status',[c.port2])}catch(e){res(null)}})}
