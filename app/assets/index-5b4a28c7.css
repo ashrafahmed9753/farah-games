@@ -219,7 +219,7 @@ html,body,#root{margin:0;min-height:100%}body{background:var(--ds-page)}.k-filec
 
 /* مركز فرح للتأهيل: header mark */
 html.toast-bar,html.toast-bar body{height:100%;overflow:hidden}
-html.toast-bar #root{height:calc(100% - 40px);overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch}
+html.toast-bar #root{height:calc(100% - 40px)!important;min-height:0!important;max-height:calc(100% - 40px)!important;overflow-y:auto!important;overflow-x:hidden;-webkit-overflow-scrolling:touch}
 .k-brand{display:flex;align-items:center;justify-content:center;gap:16px;margin:18px auto 0;padding:0 12px;flex-wrap:nowrap;min-height:76px}
 .k-brand-mark{width:76px;height:76px;object-fit:contain;display:block;flex:0 0 auto}
 .k-brand-ar{font-size:21px;font-weight:800;color:#1f2d4a;white-space:nowrap;line-height:1.35}
